@@ -1,0 +1,17 @@
+{
+  "speciesId": "sakura",
+  "seed": 1,
+  "height": 7.5,
+  "girth": 0.3,
+  "depth": 3,
+  "spread": 0.66,
+  "droop": 0.14,
+  "gnarl": 0.44,
+  "density": 1.15,
+  "leafSize": 0.44,
+  "baseColor": "#c95d86",
+  "tipColor": "#ffe0ec",
+  "mode": "standard",
+  "bark": "tropical",
+  "leaf": "blossom"
+}

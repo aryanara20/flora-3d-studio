@@ -1,0 +1,9 @@
+# Append to ~/.codex/config.toml (all projects)
+# or <repo>/.codex/config.toml (trusted projects only)
+[mcp_servers.flora3d]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/flora-3d-studio/mcp/flora3d-mcp-server.mjs"]
+cwd = "/ABSOLUTE/PATH/TO/your-project"
+
+[mcp_servers.flora3d.env]
+FLORA3D_OUTPUT_DIR = "/ABSOLUTE/PATH/TO/your-project"

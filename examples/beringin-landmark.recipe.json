@@ -1,0 +1,17 @@
+{
+  "speciesId": "beringin",
+  "seed": 4281,
+  "height": 13,
+  "girth": 0.72,
+  "depth": 3,
+  "spread": 0.84,
+  "droop": 0.28,
+  "gnarl": 0.45,
+  "density": 1.3,
+  "leafSize": 0.44,
+  "baseColor": "#1b4724",
+  "tipColor": "#549642",
+  "mode": "weeping",
+  "bark": "tropical",
+  "leaf": "broadleaf"
+}

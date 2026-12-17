@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "flora3d": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/flora-3d-studio/mcp/flora3d-mcp-server.mjs"
+      ],
+      "env": {
+        "FLORA3D_OUTPUT_DIR": "/ABSOLUTE/PATH/TO/your-project"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+name: "flora_3d_studio"
+title: "Flora 3D Studio"
+description: "Generate low-poly procedural trees (40 world species, Nusantara first — beringin, trembesi, jati, kamboja, flamboyan, kelapa, bambu, mangga) as GLB with Rama's Flora 3D Studio World Edition + its MIT zero-dependency MCP server. Use when a game/scene needs trees, vegetation, landmarks or MultiMesh forest scatter."
+category: "Game development"
+include_in_prompt: true
